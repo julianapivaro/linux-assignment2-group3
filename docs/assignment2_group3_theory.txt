@@ -1,0 +1,18 @@
+Part A – Short Answer (Conceptual) (10 pts)
+
+•	What are special path symbols ., .., and ~ used for in Linux?
+
+Answer: 
+
+. “single dot”: the current directory you're in right now;
+.. “double dot”: the parent directory (one level up from where you are);
+~ “tilde”: your home directory (shortcut to /home/yourusername).
+
+•	Briefly describe the purpose of these directories: bin/, etc/, var/, and media/.
+
+Answer:
+
+bin/ = contains binary executable files (programs and commands you can run, like ls, cat, mkdir);
+etc/ = contains configuration files for the system and applications (settings for how programs should behave);
+var/ = contains variable data that changes frequently (like log files, temporary files, cache, mail spools);
+media/ = mount point for removable media devices (like USB drives, CDs, external hard drives - they appear here when plugged in).
